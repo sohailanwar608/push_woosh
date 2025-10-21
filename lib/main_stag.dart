@@ -33,7 +33,7 @@ Future<void> _initializeApp() async {
     print('🔥 Firebase initialized for ${FlavorConfig.instance.name}');
 
     Pushwoosh.initialize({
-      "app_id": "PROD_APP_ID",
+      "app_id": "13B73-F929D",
       "sender_id": DefaultFirebaseOptions.android.messagingSenderId,
     });
 

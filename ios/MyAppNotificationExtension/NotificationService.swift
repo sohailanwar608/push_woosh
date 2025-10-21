@@ -1,6 +1,6 @@
 import UserNotifications
-// import PushwooshFramework
-import PushwooshXCFramework
+import PushwooshFramework
+// import PushwooshXCFramework
 
 class NotificationService: UNNotificationServiceExtension {
 

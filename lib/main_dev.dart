@@ -10,7 +10,6 @@ import 'flavor/flavor_config.dart';
 import 'main_prod.dart';
 import 'my_app.dart';
 
-
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
@@ -32,7 +31,7 @@ Future<void> _initializeApp() async {
     print('🔥 Firebase initialized for ${FlavorConfig.instance.name}');
 
     Pushwoosh.initialize({
-      "app_id": "PROD_APP_ID",
+      "app_id": "13B73-F929D",
       "sender_id": DefaultFirebaseOptions.android.messagingSenderId,
     });
 
@@ -55,7 +54,8 @@ Future<bool> _isIOSSimulator() async {
   try {
     final deviceInfo = DeviceInfoPlugin();
     final iosInfo = await deviceInfo.iosInfo;
-    return iosInfo.model.contains('Simulator') || iosInfo.isPhysicalDevice == false;
+    return iosInfo.model.contains('Simulator') ||
+        iosInfo.isPhysicalDevice == false;
   } catch (_) {
     return true;
   }

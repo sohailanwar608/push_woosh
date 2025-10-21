@@ -18,6 +18,7 @@
 		97C146FE1CF9000F007C117D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FD1CF9000F007C117D /* Assets.xcassets */; };
 		97C147011CF9000F007C117D /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FF1CF9000F007C117D /* LaunchScreen.storyboard */; };
 		A8DD5F6EA1F4596FEC52AF4F /* Pods_MyAppNotificationExtension.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ABFCD59892DFB460A964C74C /* Pods_MyAppNotificationExtension.framework */; };
+		04FE0E832E9C1DF40019588A /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04FE0E842E9C1DF40019588A /* NotificationService.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -93,6 +94,12 @@
 		8B491A60A8226B8E1D177A90 /* Pods-Runner.release-dev.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Runner.release-dev.xcconfig"; path = "Target Support Files/Pods-Runner/Pods-Runner.release-dev.xcconfig"; sourceTree = "<group>"; };
 		9740EEB21CF90195004384FC /* Debug.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = Debug.xcconfig; path = Flutter/Debug.xcconfig; sourceTree = "<group>"; };
 		9740EEB31CF90195004384FC /* Generated.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = Generated.xcconfig; path = Flutter/Generated.xcconfig; sourceTree = "<group>"; };
+		9740EEB41CF90195004384FC /* Debug-dev.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = Debug-dev.xcconfig; path = Flutter/Debug-dev.xcconfig; sourceTree = "<group>"; };
+		9740EEB51CF90195004384FC /* Debug-stag.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = Debug-stag.xcconfig; path = Flutter/Debug-stag.xcconfig; sourceTree = "<group>"; };
+		9740EEB61CF90195004384FC /* Debug-prod.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = Debug-prod.xcconfig; path = Flutter/Debug-prod.xcconfig; sourceTree = "<group>"; };
+		9740EEB71CF90195004384FC /* Release-dev.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = Release-dev.xcconfig; path = Flutter/Release-dev.xcconfig; sourceTree = "<group>"; };
+		9740EEB81CF90195004384FC /* Release-stag.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = Release-stag.xcconfig; path = Flutter/Release-stag.xcconfig; sourceTree = "<group>"; };
+		9740EEB91CF90195004384FC /* Release-prod.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = Release-prod.xcconfig; path = Flutter/Release-prod.xcconfig; sourceTree = "<group>"; };
 		97C146EE1CF9000F007C117D /* Runner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Runner.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		97C146FB1CF9000F007C117D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		97C146FD1CF9000F007C117D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -118,6 +125,12 @@
 		FB58C61EEEFA7BF22C040B87 /* Pods-MyAppNotificationExtension.debug-prod.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MyAppNotificationExtension.debug-prod.xcconfig"; path = "Target Support Files/Pods-MyAppNotificationExtension/Pods-MyAppNotificationExtension.debug-prod.xcconfig"; sourceTree = "<group>"; };
 		FB95E8E36965F5E491C6E705 /* Pods-RunnerTests.release-stag.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RunnerTests.release-stag.xcconfig"; path = "Target Support Files/Pods-RunnerTests/Pods-RunnerTests.release-stag.xcconfig"; sourceTree = "<group>"; };
 		FCE2A2D16A90CEE2AB9905AD /* Pods-MyAppNotificationExtension.debug-stag.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MyAppNotificationExtension.debug-stag.xcconfig"; path = "Target Support Files/Pods-MyAppNotificationExtension/Pods-MyAppNotificationExtension.debug-stag.xcconfig"; sourceTree = "<group>"; };
+		04FE0E842E9C1DF40019588A /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		04FE0E852E9C1DF40019588A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = MyAppNotificationExtension/Info.plist; sourceTree = "<group>"; };
+		04FE0E862E9C1DF40019588A /* MyAppNotificationExtension */ = {isa = PBXGroup; children = (
+			04FE0E842E9C1DF40019588A /* NotificationService.swift */,
+			04FE0E852E9C1DF40019588A /* Info.plist */,
+		); path = MyAppNotificationExtension; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -171,7 +184,13 @@
 			children = (
 				3B3967151E833CAA004F5970 /* AppFrameworkInfo.plist */,
 				9740EEB21CF90195004384FC /* Debug.xcconfig */,
+				9740EEB41CF90195004384FC /* Debug-dev.xcconfig */,
+				9740EEB51CF90195004384FC /* Debug-stag.xcconfig */,
+				9740EEB61CF90195004384FC /* Debug-prod.xcconfig */,
 				7AFA3C8E1D35360C0083082E /* Release.xcconfig */,
+				9740EEB71CF90195004384FC /* Release-dev.xcconfig */,
+				9740EEB81CF90195004384FC /* Release-stag.xcconfig */,
+				9740EEB91CF90195004384FC /* Release-prod.xcconfig */,
 				9740EEB31CF90195004384FC /* Generated.xcconfig */,
 			);
 			name = Flutter;
@@ -186,6 +205,7 @@
 				331C8082294A63A400263BE5 /* RunnerTests */,
 				B23E0E21DEACB5B77F643EC7 /* Pods */,
 				7346DBA13DD04DB999491A59 /* Frameworks */,
+				04FE0E862E9C1DF40019588A /* MyAppNotificationExtension */,
 			);
 			sourceTree = "<group>";
 		};
@@ -516,6 +536,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				04FE0E832E9C1DF40019588A /* NotificationService.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -630,9 +651,9 @@
 		};
 		04CD98B82EA7A49F00DC667B /* Debug-dev */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 9740EEB21CF90195004384FC /* Debug.xcconfig */;
+			baseConfigurationReference = 9740EEB41CF90195004384FC /* Debug-dev.xcconfig */;
 			buildSettings = {
-				APP_DISPLAY_NAME = "pushwoosh-dev";
+				APP_DISPLAY_NAME = "Pushwoosh Dev";
 				"APP_DISPLAY_NAME[arch=*]" = "";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
@@ -645,7 +666,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.sohail.madefordeals;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sohail.madefordeals.dev;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_OBJC_BRIDGING_HEADER = "Runner/Runner-Bridging-Header.h";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
@@ -701,7 +722,7 @@
 				MARKETING_VERSION = 1.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
-				PRODUCT_BUNDLE_IDENTIFIER = com.sohail.madefordeals.MyAppNotificationExtension;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sohail.madefordeals.dev.MyAppNotificationExtension;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
@@ -768,9 +789,9 @@
 		};
 		04CD98BC2EA7A4B000DC667B /* Release-dev */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 7AFA3C8E1D35360C0083082E /* Release.xcconfig */;
+			baseConfigurationReference = 9740EEB71CF90195004384FC /* Release-dev.xcconfig */;
 			buildSettings = {
-				APP_DISPLAY_NAME = "pushwoosh-dev";
+				APP_DISPLAY_NAME = "Pushwoosh Dev";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_ENTITLEMENTS = Runner/Runner.entitlements;
@@ -782,7 +803,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.sohail.madefordeals;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sohail.madefordeals.dev;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_OBJC_BRIDGING_HEADER = "Runner/Runner-Bridging-Header.h";
 				SWIFT_VERSION = 5.0;
@@ -834,7 +855,7 @@
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MARKETING_VERSION = 1.0;
 				MTL_FAST_MATH = YES;
-				PRODUCT_BUNDLE_IDENTIFIER = com.sohail.madefordeals.MyAppNotificationExtension;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sohail.madefordeals.dev.MyAppNotificationExtension;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -897,9 +918,9 @@
 		};
 		04CD98C02EA7A4B700DC667B /* Profile-dev */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 7AFA3C8E1D35360C0083082E /* Release.xcconfig */;
+			baseConfigurationReference = 9740EEB71CF90195004384FC /* Release-dev.xcconfig */;
 			buildSettings = {
-				APP_DISPLAY_NAME = "pushwoosh-dev";
+				APP_DISPLAY_NAME = "Pushwoosh Dev";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_ENTITLEMENTS = Runner/Runner.entitlements;
@@ -911,7 +932,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.sohail.madefordeals;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sohail.madefordeals.dev;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_OBJC_BRIDGING_HEADER = "Runner/Runner-Bridging-Header.h";
 				SWIFT_VERSION = 5.0;
@@ -963,7 +984,7 @@
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MARKETING_VERSION = 1.0;
 				MTL_FAST_MATH = YES;
-				PRODUCT_BUNDLE_IDENTIFIER = com.sohail.madefordeals.MyAppNotificationExtension;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sohail.madefordeals.dev.MyAppNotificationExtension;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -1031,9 +1052,9 @@
 		};
 		04CD98C42EA7A4D500DC667B /* Debug-prod */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 9740EEB21CF90195004384FC /* Debug.xcconfig */;
+			baseConfigurationReference = 9740EEB61CF90195004384FC /* Debug-prod.xcconfig */;
 			buildSettings = {
-				APP_DISPLAY_NAME = "pushwoosh-prod";
+				APP_DISPLAY_NAME = "Pushwoosh";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_ENTITLEMENTS = Runner/Runner.entitlements;
@@ -1171,9 +1192,9 @@
 		};
 		04CD98C82EA7A4DD00DC667B /* Debug-stag */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 9740EEB21CF90195004384FC /* Debug.xcconfig */;
+			baseConfigurationReference = 9740EEB51CF90195004384FC /* Debug-stag.xcconfig */;
 			buildSettings = {
-				APP_DISPLAY_NAME = "pushwoosh-stag";
+				APP_DISPLAY_NAME = "Pushwoosh Staging";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_ENTITLEMENTS = Runner/Runner.entitlements;
@@ -1185,7 +1206,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.sohail.madefordeals;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sohail.madefordeals.pre;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_OBJC_BRIDGING_HEADER = "Runner/Runner-Bridging-Header.h";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
@@ -1241,7 +1262,7 @@
 				MARKETING_VERSION = 1.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
-				PRODUCT_BUNDLE_IDENTIFIER = com.sohail.madefordeals.MyAppNotificationExtension;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sohail.madefordeals.pre.MyAppNotificationExtension;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
@@ -1308,9 +1329,9 @@
 		};
 		04CD98CC2EA7A4EF00DC667B /* Release-prod */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 7AFA3C8E1D35360C0083082E /* Release.xcconfig */;
+			baseConfigurationReference = 9740EEB91CF90195004384FC /* Release-prod.xcconfig */;
 			buildSettings = {
-				APP_DISPLAY_NAME = "pushwoosh-prod";
+				APP_DISPLAY_NAME = "Pushwoosh";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_ENTITLEMENTS = Runner/Runner.entitlements;
@@ -1439,9 +1460,9 @@
 		};
 		04CD98D02EA7A4FE00DC667B /* Release-stag */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 7AFA3C8E1D35360C0083082E /* Release.xcconfig */;
+			baseConfigurationReference = 9740EEB81CF90195004384FC /* Release-stag.xcconfig */;
 			buildSettings = {
-				APP_DISPLAY_NAME = "pushwoosh-stag";
+				APP_DISPLAY_NAME = "Pushwoosh Staging";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_ENTITLEMENTS = Runner/Runner.entitlements;
@@ -1453,7 +1474,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.sohail.madefordeals;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sohail.madefordeals.pre;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_OBJC_BRIDGING_HEADER = "Runner/Runner-Bridging-Header.h";
 				SWIFT_VERSION = 5.0;
@@ -1505,7 +1526,7 @@
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MARKETING_VERSION = 1.0;
 				MTL_FAST_MATH = YES;
-				PRODUCT_BUNDLE_IDENTIFIER = com.sohail.madefordeals.MyAppNotificationExtension;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sohail.madefordeals.pre.MyAppNotificationExtension;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -1568,9 +1589,9 @@
 		};
 		04CD98D42EA7A50C00DC667B /* Profile-prod */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 7AFA3C8E1D35360C0083082E /* Release.xcconfig */;
+			baseConfigurationReference = 9740EEB91CF90195004384FC /* Release-prod.xcconfig */;
 			buildSettings = {
-				APP_DISPLAY_NAME = "pushwoosh-prod";
+				APP_DISPLAY_NAME = "Pushwoosh";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_ENTITLEMENTS = Runner/Runner.entitlements;
@@ -1697,9 +1718,9 @@
 		};
 		04CD98D82EA7A51C00DC667B /* Profile-stag */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 7AFA3C8E1D35360C0083082E /* Release.xcconfig */;
+			baseConfigurationReference = 9740EEB81CF90195004384FC /* Release-stag.xcconfig */;
 			buildSettings = {
-				APP_DISPLAY_NAME = "pushwoosh-stag";
+				APP_DISPLAY_NAME = "Pushwoosh Staging";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_ENTITLEMENTS = Runner/Runner.entitlements;
@@ -1711,7 +1732,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.sohail.madefordeals;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sohail.madefordeals.pre;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_OBJC_BRIDGING_HEADER = "Runner/Runner-Bridging-Header.h";
 				SWIFT_VERSION = 5.0;
@@ -1763,7 +1784,7 @@
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MARKETING_VERSION = 1.0;
 				MTL_FAST_MATH = YES;
-				PRODUCT_BUNDLE_IDENTIFIER = com.sohail.madefordeals.MyAppNotificationExtension;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sohail.madefordeals.pre.MyAppNotificationExtension;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -1942,7 +1963,7 @@
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 7AFA3C8E1D35360C0083082E /* Release.xcconfig */;
 			buildSettings = {
-				APP_DISPLAY_NAME = "";
+				APP_DISPLAY_NAME = "Pushwoosh";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_ENTITLEMENTS = Runner/Runner.entitlements;
@@ -2127,7 +2148,7 @@
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 9740EEB21CF90195004384FC /* Debug.xcconfig */;
 			buildSettings = {
-				APP_DISPLAY_NAME = "";
+				APP_DISPLAY_NAME = "Pushwoosh";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_ENTITLEMENTS = Runner/Runner.entitlements;
@@ -2152,7 +2173,7 @@
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 7AFA3C8E1D35360C0083082E /* Release.xcconfig */;
 			buildSettings = {
-				APP_DISPLAY_NAME = "";
+				APP_DISPLAY_NAME = "Pushwoosh";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_ENTITLEMENTS = Runner/Runner.entitlements;
