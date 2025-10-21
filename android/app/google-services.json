@@ -1,0 +1,219 @@
+{
+  "project_info": {
+    "project_number": "589462099933",
+    "project_id": "navigator-app-353cd",
+    "storage_bucket": "navigator-app-353cd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:589462099933:android:97ddf5c6a72bfeb8b64834",
+        "android_client_info": {
+          "package_name": "com.ai360.qrplus.dev"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNZB3qhPtdJwB718nKcgjXenbnXIIDIQI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:589462099933:android:78b844ab73ba605bb64834",
+        "android_client_info": {
+          "package_name": "com.example.call"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNZB3qhPtdJwB718nKcgjXenbnXIIDIQI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:589462099933:android:acfcc8877e453df7b64834",
+        "android_client_info": {
+          "package_name": "com.example.care_align_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNZB3qhPtdJwB718nKcgjXenbnXIIDIQI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:589462099933:android:c15c6fedb345da1eb64834",
+        "android_client_info": {
+          "package_name": "com.example.lnf"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNZB3qhPtdJwB718nKcgjXenbnXIIDIQI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:589462099933:android:40ab21a6df1dcde9b64834",
+        "android_client_info": {
+          "package_name": "com.example.pushwoosh_demo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNZB3qhPtdJwB718nKcgjXenbnXIIDIQI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:589462099933:android:f1c774c85ea8c1a9b64834",
+        "android_client_info": {
+          "package_name": "com.season3group.aventu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNZB3qhPtdJwB718nKcgjXenbnXIIDIQI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:589462099933:android:7815ebc8c1404906b64834",
+        "android_client_info": {
+          "package_name": "com.sohail.madefordeals"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNZB3qhPtdJwB718nKcgjXenbnXIIDIQI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:589462099933:android:18954920a0aef6e6b64834",
+        "android_client_info": {
+          "package_name": "com.sohail.madefordeals.dev"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNZB3qhPtdJwB718nKcgjXenbnXIIDIQI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:589462099933:android:7c2928b51ffda289b64834",
+        "android_client_info": {
+          "package_name": "com.sohail.madefordeals.pre"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNZB3qhPtdJwB718nKcgjXenbnXIIDIQI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:589462099933:android:92144a13867cccb5b64834",
+        "android_client_info": {
+          "package_name": "com.sohail.madefordeals.stag"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNZB3qhPtdJwB718nKcgjXenbnXIIDIQI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:589462099933:android:a9568b1751bd3fb8b64834",
+        "android_client_info": {
+          "package_name": "cz.coin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNZB3qhPtdJwB718nKcgjXenbnXIIDIQI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

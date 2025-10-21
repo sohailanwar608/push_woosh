@@ -1,0 +1,78 @@
+PODS:
+  - device_info_plus (0.0.1):
+    - Flutter
+  - Firebase/CoreOnly (11.15.0):
+    - FirebaseCore (~> 11.15.0)
+  - firebase_core (3.15.2):
+    - Firebase/CoreOnly (= 11.15.0)
+    - Flutter
+  - FirebaseCore (11.15.0):
+    - FirebaseCoreInternal (~> 11.15.0)
+    - GoogleUtilities/Environment (~> 8.1)
+    - GoogleUtilities/Logger (~> 8.1)
+  - FirebaseCoreInternal (11.15.0):
+    - "GoogleUtilities/NSData+zlib (~> 8.1)"
+  - Flutter (1.0.0)
+  - GoogleUtilities/Environment (8.1.0):
+    - GoogleUtilities/Privacy
+  - GoogleUtilities/Logger (8.1.0):
+    - GoogleUtilities/Environment
+    - GoogleUtilities/Privacy
+  - "GoogleUtilities/NSData+zlib (8.1.0)":
+    - GoogleUtilities/Privacy
+  - GoogleUtilities/Privacy (8.1.0)
+  - pushwoosh_flutter (2.3.14):
+    - Flutter
+    - PushwooshXCFramework (= 6.10.2)
+  - PushwooshXCFramework (6.10.2):
+    - PushwooshXCFramework/Core (= 6.10.2)
+  - PushwooshXCFramework/Core (6.10.2):
+    - PushwooshXCFramework/PushwooshBridge
+    - PushwooshXCFramework/PushwooshCore
+    - PushwooshXCFramework/PushwooshLiveActivities
+  - PushwooshXCFramework/PushwooshBridge (6.10.2):
+    - PushwooshXCFramework/PushwooshCore
+  - PushwooshXCFramework/PushwooshCore (6.10.2)
+  - PushwooshXCFramework/PushwooshLiveActivities (6.10.2):
+    - PushwooshXCFramework/PushwooshBridge
+    - PushwooshXCFramework/PushwooshCore
+
+DEPENDENCIES:
+  - device_info_plus (from `.symlinks/plugins/device_info_plus/ios`)
+  - firebase_core (from `.symlinks/plugins/firebase_core/ios`)
+  - Flutter (from `Flutter`)
+  - pushwoosh_flutter (from `.symlinks/plugins/pushwoosh_flutter/ios`)
+  - PushwooshXCFramework
+
+SPEC REPOS:
+  trunk:
+    - Firebase
+    - FirebaseCore
+    - FirebaseCoreInternal
+    - GoogleUtilities
+    - PushwooshXCFramework
+
+EXTERNAL SOURCES:
+  device_info_plus:
+    :path: ".symlinks/plugins/device_info_plus/ios"
+  firebase_core:
+    :path: ".symlinks/plugins/firebase_core/ios"
+  Flutter:
+    :path: Flutter
+  pushwoosh_flutter:
+    :path: ".symlinks/plugins/pushwoosh_flutter/ios"
+
+SPEC CHECKSUMS:
+  device_info_plus: bf2e3232933866d73fe290f2942f2156cdd10342
+  Firebase: d99ac19b909cd2c548339c2241ecd0d1599ab02e
+  firebase_core: 99a37263b3c27536063a7b601d9e2a49400a433c
+  FirebaseCore: efb3893e5b94f32b86e331e3bd6dadf18b66568e
+  FirebaseCoreInternal: 9afa45b1159304c963da48addb78275ef701c6b4
+  Flutter: e0871f40cf51350855a761d2e70bf5af5b9b5de7
+  GoogleUtilities: 00c88b9a86066ef77f0da2fab05f65d7768ed8e1
+  pushwoosh_flutter: 27f5cde334c6427f2550bf275eed335dc2b23971
+  PushwooshXCFramework: 7e0fd4a77a273e1b46c709dab33fc6e834bad8cb
+
+PODFILE CHECKSUM: 7f2cc5ccdcad1468a2f10f0c55f13f9a162fb4fd
+
+COCOAPODS: 1.16.2
